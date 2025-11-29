@@ -1,0 +1,8 @@
+{
+  "name": "Nebula OS",
+  "description": "A fully functional, aesthetic Web OS inspired by macOS, featuring a Python terminal, creative tools, and AI integration.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
